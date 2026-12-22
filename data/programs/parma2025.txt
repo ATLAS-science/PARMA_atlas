@@ -1,0 +1,12 @@
+# PARMA-DITAM 2025 (16th PARMA-DITAM), held with HIPEAC 2025
+# source: https://www.dagstuhl.de/dagpub/978-3-95977-363-8; https://dblp.org/rec/conf/hipeac/RodriguezYKC25; https://dblp.org/rec/conf/hipeac/CurzelG25; https://dblp.org/rec/conf/hipeac/MuttilloSVSPF25; https://dblp.org/rec/conf/hipeac/CastillonHK25; https://dblp.org/rec/conf/hipeac/PeruginiK25; https://dblp.org/rec/conf/hipeac/RoyuelaMYP25 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Proceedings | 
+@talk Editors of the proceedings | Daniele Cattaneo {Daniele Cattaneo Dblpbjcxfaacyc} [editor]; Maria Fazio {Maria Fazio Dblpajxebdf} [editor]; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi} [editor]; Gabriele Morabito {Gabriele Morabito Dblpdfbxgbee} [editor]
+@session Papers | 
+Analysis of GPU Memory Allocation Characteristics | Marcos Rodriguez {Marcos Rodriguez Dblpbcaxeihg}; Irune Yarza {Irune Yarza Dblpcaixhhda}; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}; Alejandro J. Calderón {Alejandro J. Calderón Dblpcfixgded}
+Custom Floating-Point Computations for the Optimization of ODE Solvers on FPGA | Serena Curzel {Serena Curzel Dblpcijxaagg}; Marco Gribaudo {Marco Gribaudo Dblpafxcgad}
+System-Level Timing Performance Estimation Based on a Unifying HW/SW Performance Metric | Vittoriano Muttillo {Vittoriano Muttillo Dblpbfaxcacf}; Vincenzo Stoico {Vincenzo Stoico Dblpcbhxhcgc}; Giacomo Valente {Giacomo Valente Dblpbgjxcdhb}; Marco Santic {Marco Santic Dblpbchxhgea}; Luigi Pomante {Luigi Pomante Dblpgaxcia}; Daniele Frigioni {Daniele Frigioni Dblpfxdanielefrigioni}
+Towards Studying the Effect of Compiler Optimizations and Software Randomization on GPU Reliability | Pau López Castillón {Pau López Castillón Dblpdjgxfhdd}; Xavier Caricchio Hernández {Xavier Caricchio Hernández Dblpdjjxcbae}; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}
+Evaluation of the Parallel Features of Rust for Space Systems | Alberto Perugini {Alberto Perugini Dblpdjjxbhcg}; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}
+HiPART: High-Performance Technology for Advanced Real-Time Systems | Sara Royuela {Sara Royuela Dblpffxbbebi}; Adrian Munera {Adrian Munera Dblpcgixbjeb}; Chenle Yu {Chenle Yu Dblpcggxcefd}; Josep Pinot {Josep Pinot Dblpdjjxcaig}

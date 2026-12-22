@@ -1,0 +1,13 @@
+# PARMA-DITAM 2014 (5th PARMA-DITAM), held with HIPEAC 2014
+# source: https://doi.org/10.1145/2556863; https://dblp.org/rec/conf/hipeac/GohringerT14; https://dblp.org/rec/conf/hipeac/NobrePCCD14; https://dblp.org/rec/conf/hipeac/Sotiriou-Xanthopoulos14; https://dblp.org/rec/conf/hipeac/SideropoulosP14; https://dblp.org/rec/conf/hipeac/MassariCBF14; https://dblp.org/rec/conf/hipeac/LibuttiMBF14; https://dblp.org/rec/conf/hipeac/HarbinI14 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Proceedings | 
+@talk Editors of the proceedings | Cristina Silvano {Cristina Silvano Dblpigxjad} [editor]; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc} [editor]; Michael Hübner {Michael Hübner Dblpfgxcjaa} [editor]
+@session Papers | 
+An Interactive Tool based on Polly for Detection and Parallelization of Loops | Diana Göhringer {Diana Göhringer Dblpbdxciee}; Jan Tepelmann {Jan Tepelmann Dblpbhexibdj}
+On Expressing Strategies for Directive-Driven Multicore Programing Models | Ricardo Nobre {Ricardo Nobre Dblpjbxbbbde}; Pedro Pinto {Pedro Pinto Dblpdfaxabfdyc}; Tiago Carvalho {Tiago Carvalho Dblpahxbagjjyb}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}; Pedro C. Diniz {Pedro C. Diniz Dblpdxpedrocdiniz}
+Effective Platform-Level Exploration for Heterogeneous Multicores Exploiting Simulation-Induced Slacks | Efstathios Sotiriou-Xanthopoulos {Efstathios Sotiriou-Xanthopoulos Dblphfxjddi}; Sotirios Xydis {Sotirios Xydis Dblpbjxbdch}; Kostas Siozios {Kostas Siozios Dblpsxksiozios}; George Economakos {George Economakos Dblpfhxfajg}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+A cycle-accurate synthesizable MIPS simulator in Simulink | Thomas Sideropoulos {Thomas Sideropoulos Dblpbhexicdf}; Nikos P. Pitsianis {Nikos P. Pitsianis Dblpefxjda}
+Extending a Run-time Resource Management framework to support OpenCL and Heterogeneous Systems | Giuseppe Massari {Giuseppe Massari Dblpbcaxchgc}; Chiara Caffarri {Chiara Caffarri Dblpbhexiaci}; Patrick Bellasi {Patrick Bellasi Dblpbhxhdfg}; William Fornaciari {William Fornaciari Dblpbgxejej}
+Exploiting Performance Counters for Energy Efficient Co-Scheduling of Mixed Workloads on Multi-Core Platforms | Simone Libutti {Simone Libutti Dblpbfcxjche}; Giuseppe Massari {Giuseppe Massari Dblpbcaxchgc}; Patrick Bellasi {Patrick Bellasi Dblpbhxhdfg}; William Fornaciari {William Fornaciari Dblpbgxejej}
+Fine-Grained Link Locking Within Power and Latency Transaction Level Modelling in Wormhole Switching Non-Preemptive Networks On Chip | James Harbin {James Harbin Dblpdjxbaiag}; Leandro Soares Indrusiak {Leandro Soares Indrusiak Dblpixlsindrusiak}

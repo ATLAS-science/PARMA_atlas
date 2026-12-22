@@ -1,0 +1,29 @@
+# All PARMA-DITAM workshops. host = the bigger conference it was held together with: arcs = ARCS (International Conference on Architecture of Computing Systems), hipeac = HiPEAC (International Conference on High Performance, Edge and Cloud Computing).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2010, dates: "February 22-25, 2010", place: "Hannover, Germany", web: "https://dblp.org/db/conf/arcs/arcs2010w.html", program: "parma2010.txt", checked: true, host: arcs}   # 1st PARMA-DITAM
+- {n: 2, year: 2011, dates: "February 22-25, 2011", place: "Como, Italy", web: "http://www.vde-verlag.de/buecher/563333/arcs-2011.html", program: "parma2011.txt", checked: true, host: arcs}   # 2nd PARMA-DITAM
+- {n: 3, year: 2012, dates: "February 28 - March 2, 2012", place: "Munich, Germany", web: "https://dblp.org/db/conf/arcs/arcs2012w.html", program: "parma2012.txt", checked: true, host: arcs}   # 3rd PARMA-DITAM
+- {n: 4, year: 2014, dates: "January 20, 2014", place: "Vienna, Austria", web: "https://doi.org/10.1145/2556863", program: "parma2014.txt", checked: true, host: hipeac}   # 5th PARMA-DITAM
+- {n: 5, year: 2015, dates: "January 21, 2015", place: "Amsterdam, The Netherlands", web: "https://doi.org/10.1145/2701310", program: "parma2015.txt", checked: true, host: hipeac}   # 6th PARMA-DITAM
+- {n: 6, year: 2016, dates: "January 18, 2016", place: "Prague, Czech Republic", web: "https://doi.org/10.1145/2872421", program: "parma2016.txt", checked: true, host: hipeac}   # 7th PARMA-DITAM
+- {n: 7, year: 2017, dates: "January 25, 2017", place: "Stockholm, Sweden", web: "https://doi.org/10.1145/3029580", program: "parma2017.txt", checked: true, host: hipeac}   # 8th PARMA-DITAM
+- {n: 8, year: 2018, dates: "January 23, 2018", place: "Manchester, UK", web: "https://doi.org/10.1145/3183767", program: "parma2018.txt", checked: true, host: hipeac}   # 9th PARMA-DITAM
+- {n: 9, year: 2020, dates: "January 2020", place: "Bologna, Italy", web: "https://doi.org/10.1145/3381427", program: "parma2020.txt", checked: true, host: hipeac}   # 11th PARMA-DITAM
+- {n: 10, year: 2021, dates: "January 19, 2021", place: "online (Budapest, Hungary)", web: "https://www.dagstuhl.de/dagpub/978-3-95977-181-8", program: "parma2021.txt", checked: true, host: hipeac}   # 12th PARMA-DITAM
+- {n: 11, year: 2022, dates: "June 22, 2022", place: "Budapest, Hungary", web: "https://www.dagstuhl.de/dagpub/978-3-95977-231-0", program: "parma2022.txt", checked: true, host: hipeac}   # 13th PARMA-DITAM
+- {n: 12, year: 2023, dates: "January 17, 2023", place: "Toulouse, France", web: "https://www.dagstuhl.de/dagpub/978-3-95977-269-3", program: "parma2023.txt", checked: true, host: hipeac}   # 14th PARMA-DITAM
+- {n: 13, year: 2024, dates: "January 18, 2024", place: "Munich, Germany", web: "https://www.dagstuhl.de/dagpub/978-3-95977-307-2", program: "parma2024.txt", checked: true, host: hipeac}   # 15th PARMA-DITAM
+- {n: 14, year: 2025, dates: "January 22, 2025", place: "Barcelona, Spain", web: "https://www.dagstuhl.de/dagpub/978-3-95977-363-8", program: "parma2025.txt", checked: true, host: hipeac}   # 16th PARMA-DITAM
+- {n: 15, year: 2026, dates: "January 27, 2026", place: "Krakow, Poland", web: "https://www.dagstuhl.de/dagpub/978-3-95977-416-1", program: "parma2026.txt", checked: true, host: hipeac}   # 17th PARMA-DITAM

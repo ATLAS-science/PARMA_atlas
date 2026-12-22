@@ -1,0 +1,12 @@
+# PARMA-DITAM 2016 (7th PARMA-DITAM), held with HIPEAC 2016
+# source: https://doi.org/10.1145/2872421; https://dblp.org/rec/conf/hipeac/CherubinSA16; https://dblp.org/rec/conf/hipeac/AshouriBPS16; https://dblp.org/rec/conf/hipeac/MadhuRDMNN16; https://dblp.org/rec/conf/hipeac/MendisI16; https://dblp.org/rec/conf/hipeac/GeorgiadisXS16; https://dblp.org/rec/conf/hipeac/FornaciariPRMB16 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Proceedings | 
+@talk Editors of the proceedings | Cristina Silvano {Cristina Silvano Dblpigxjad} [editor]; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc} [editor]; Giovanni Agosta {Giovanni Agosta Dblpaxgiovanniagosta} [editor]; Michael Hübner {Michael Hübner Dblpfgxcjaa} [editor]
+@session Papers | 
+Stack size estimation on machine-independent intermediate code for OpenCL kernels | Stefano Cherubin {Stefano Cherubin Dblpbiaxibbj}; Michele Scandale {Michele Scandale Dblpbdexiidh}; Giovanni Agosta {Giovanni Agosta Dblpaxgiovanniagosta}
+Predictive modeling methodology for compiler phase-ordering | Amir Hossein Ashouri {Amir Hossein Ashouri Dblpbdhxjcjh}; Andrea Bignoli {Andrea Bignoli Dblpbibxbida}; Gianluca Palermo {Gianluca Palermo Dblpihxfgf}; Cristina Silvano {Cristina Silvano Dblpigxjad}
+Flexible resource allocation and management for application graphs on ReNÉ MPSoC | Kavitha T. Madhu {Kavitha T. Madhu Dblpbfaxidah}; Anuj Rao {Anuj Rao Dblpbibxbide}; Saptarsi Das {Saptarsi Das Dblpchxhefe}; Madhava Krishna C. {Madhava Krishna C. Dblpbfaxibjf}; S. K. Nandy {S. K. Nandy Dblpnxsknandy}; Ranjani Narayan {Ranjani Narayan Dblpfgxba}
+Low communication overhead dynamic mapping of multiple HEVC video stream decoding on NoCs | Hashan Roshantha Mendis {Hashan Roshantha Mendis Dblpbfbxfhib}; Leandro Soares Indrusiak {Leandro Soares Indrusiak Dblpixlsindrusiak}
+Deploying and monitoring hadoop MapReduce analytics on single-chip cloud computer | Andreas-Lazaros Georgiadis {Andreas-Lazaros Georgiadis Dblpbibxbici}; Sotirios Xydis {Sotirios Xydis Dblpbjxbdch}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+Runtime resource management for embedded and HPC systems | William Fornaciari {William Fornaciari Dblpbgxejej}; Gianmario Pozzi {Gianmario Pozzi Dblpbibxbidd}; Federico Reghenzani {Federico Reghenzani Dblpbibxbicj}; Andrea Marchese {Andrea Marchese Dblpjjxhdef}; Mauro Belluschi {Mauro Belluschi Dblpbibxbidg}

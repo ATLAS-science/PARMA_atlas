@@ -1,0 +1,9 @@
+# PARMA-DITAM 2020 (11th PARMA-DITAM), held with HIPEAC 2020
+# source: https://doi.org/10.1145/3381427; https://dblp.org/rec/conf/hipeac/HosseinabadyN20; https://dblp.org/rec/conf/hipeac/Nunez-YanezNEH20; https://dblp.org/rec/conf/hipeac/DobiasCS20; https://dblp.org/rec/conf/hipeac/MuttilloGFP20; https://dblp.org/rec/conf/hipeac/FossatiCCCA20 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Sparse Matrix-Dense Matrix Multiplication on Heterogeneous CPU+FPGA Embedded System | Mohammad Hosseinabady {Mohammad Hosseinabady Dblpeixcbfh}; José L. Núñez-Yáñez {José L. Núñez-Yáñez Dblpjjxdcfi}
+Run-Time Power Modelling in Embedded GPUs with Dynamic Voltage and Frequency Scaling | José L. Núñez-Yáñez {José L. Núñez-Yáñez Dblpjjxdcfi}; Kris Nikov {Kris Nikov Dblpcgbxcdij}; Kerstin Eder {Kerstin Eder Dblpfgxgaic}; Mohammad Hosseinabady {Mohammad Hosseinabady Dblpeixcbfh}
+Fault-Tolerant Online Scheduling Algorithms for CubeSats | Petr Dobiás {Petr Dobiás Dblpccaxhfcj}; Emmanuel Casseau {Emmanuel Casseau Dblphfxdgag}; Oliver Sinnen {Oliver Sinnen Dblpagxgaef}
+An OpenMP Parallel Genetic Algorithm for Design Space Exploration of Heterogeneous Multi-processor Embedded Systems | Vittoriano Muttillo {Vittoriano Muttillo Dblpbfaxcacf}; Paolo Giammatteo {Paolo Giammatteo Dblpbhjxbgea}; Giuseppe Fiorilli {Giuseppe Fiorilli Dblpcgbxcdjb}; Luigi Pomante {Luigi Pomante Dblpgaxcia}
+Automated Precision Tuning in Activity Classification Systems: A Case Study | Nicola Fossati {Nicola Fossati Dblpcgbxcdja}; Daniele Cattaneo {Daniele Cattaneo Dblpbjcxfaacyc}; Michele Chiari {Michele Chiari Dblpbiixfhcf}; Stefano Cherubin {Stefano Cherubin Dblpbiaxibbj}; Giovanni Agosta {Giovanni Agosta Dblpaxgiovanniagosta}
