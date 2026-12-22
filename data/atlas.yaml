@@ -1,0 +1,22 @@
+# Settings of the PARMA-DITAM (PARMA) atlas. Read by tools/build_atlas.py.
+id: parma
+short: "PARMA-DITAM (PARMA)"
+name: "Workshop on Parallel Programming and Run-Time Management Techniques for Many-core Architectures"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PARMA_atlas
+site: https://atlas-science.github.io/PARMA_atlas/
+intro: >-
+  Every circle is a person who took part in PARMA-DITAM (PARMA), the Workshop on Parallel Programming and Run-Time Management Techniques for Many-core Architectures:
+  a workshop on programs for chips with many processors, and on sharing the work between the processors while a program runs. Since 2014 it is held jointly with DITAM, the Workshop on Design Tools and Architectures for Multicore Embedded Computing Platforms.
+  Its first three editions met with ARCS; since 2013 it meets with the HiPEAC conference.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/, https://dblp.org/db/conf/hipeac/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the editions of 2013 and 2019, and the organizers of the first years.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,12 @@
+# PARMA-DITAM 2015 (6th PARMA-DITAM), held with HIPEAC 2015
+# source: https://doi.org/10.1145/2701310; https://dblp.org/rec/conf/hipeac/RosK15; https://dblp.org/rec/conf/hipeac/RakotovaoPMRNL15; https://dblp.org/rec/conf/hipeac/NarayananS15; https://dblp.org/rec/conf/hipeac/ShafikDYMA15; https://dblp.org/rec/conf/hipeac/OtoomTAA15; https://dblp.org/rec/conf/hipeac/ElangovanBA15 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Proceedings | 
+@talk Editors of the proceedings | Giovanni Agosta {Giovanni Agosta Dblpaxgiovanniagosta} [editor]; Cristina Silvano {Cristina Silvano Dblpigxjad} [editor]; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc} [editor]; Michael Hübner {Michael Hübner Dblpfgxcjaa} [editor]
+@session Papers | 
+Fast&Furious: A Tool for Detecting Covert Racing | Alberto Ros {Alberto Ros Dblpicxdffg}; Stefanos Kaxiras {Stefanos Kaxiras Dblpkxstefanoskaxiras}
+Intelligent Vehicle Perception: Toward the Integration on Embedded Many-core | Tiana A. Rakotovao {Tiana A. Rakotovao Dblpbhexiaii}; Diego Puschini {Diego Puschini Dblpjixfhjh}; Julien Mottin {Julien Mottin Dblpbcdxcdcb}; Lukas Rummelhard {Lukas Rummelhard Dblpbeixhbee}; Amaury Nègre {Amaury Nègre Dblpadxefdd}; Christian Laugier {Christian Laugier Dblpjfxfjhb}
+Sequential and Parallel Code Sections are Different: they may require different Processors | Surya Narayanan {Surya Narayanan Dblpecxbafbf}; André Seznec {André Seznec Dblpaixgaee}
+Adaptive Energy Minimization of OpenMP Parallel Applications on Many-Core Systems | Rishad A. Shafik {Rishad A. Shafik Dblpgaxgbh}; Anup Das {Anup Das Dblpjfxjgdj}; Sheng Yang {Sheng Yang Dblpgjxebaeyd}; Geoff V. Merrett {Geoff V. Merrett Dblphjxcihe}; Bashir M. Al-Hashimi {Bashir M. Al-Hashimi Dblpeixfbdj}
+Scalable and Dynamic Global Power Management for Multicore Chips | Mwaffaq Otoom {Mwaffaq Otoom Dblpdhxdbcc}; Pedro Trancoso {Pedro Trancoso Dblpgjxdef}; Hisham M. Almasaeid {Hisham M. Almasaeid Dblpggxdafa}; Mohammad A. Alzubaidi {Mohammad A. Alzubaidi Dblpgaxiacj}
+Auto-Tuning OmpSs-OpenCL Kernels Across GPU Machines | Vinoth Krishnan Elangovan {Vinoth Krishnan Elangovan Dblpgfxdfd}; Rosa M. Badia {Rosa M. Badia Dblpiixjcj}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}

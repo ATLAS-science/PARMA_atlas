@@ -1,0 +1,10 @@
+# PARMA-DITAM 2017 (8th PARMA-DITAM), held with HIPEAC 2017
+# source: https://doi.org/10.1145/3029580; https://dblp.org/rec/conf/hipeac/DoukasXS17; https://dblp.org/rec/conf/hipeac/LiK17; https://dblp.org/rec/conf/hipeac/Auras-Rodriguez17; https://dblp.org/rec/conf/hipeac/PereiraIS17; https://dblp.org/rec/conf/hipeac/FraserUGBLJV17; https://dblp.org/rec/conf/hipeac/YangJHS17 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Dataflow Acceleration of scikit-learn Gaussian Process Regression | Michail Doukas {Michail Doukas Dblpbjjxajjf}; Sotirios Xydis {Sotirios Xydis Dblpbjxbdch}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+VectorPU: A Generic and Efficient Data-container and Component Model for Transparent Data Transfer on GPU-based Heterogeneous Systems | Lu Li {Lu Li Dblphcxccggyb}; Christoph W. Kessler {Christoph W. Kessler Dblpkxchristophwkessler}
+Using PEGs for Automatic Extraction of Memory Access Descriptions to Support Data-Parallel Pattern Recognition | María H. Auras-Rodríguez {María H. Auras-Rodríguez Dblpbjjxbaai}; Anthony Zimmermann {Anthony Zimmermann Dblpbjjxbaac}; Gerd Ascheid {Gerd Ascheid Dblpacxfddg}; Rainer Leupers {Rainer Leupers Dblpbexgdag}
+On Boosting Energy-Efficiency of Heterogeneous Embedded Systems via Game Theory | David Pereira {David Pereira Dblpjixgccg}; Aleksandar Ilic {Aleksandar Ilic Dblpidxbhch}; Leonel Sousa {Leonel Sousa Dblpsxleonelsousa}
+Scaling Binarized Neural Networks on Reconfigurable Logic | Nicholas J. Fraser {Nicholas J. Fraser Dblpbeaxcdjb}; Yaman Umuroglu {Yaman Umuroglu Dblpbffxedjc}; Giulio Gambardella {Giulio Gambardella Dblpebxbagjg}; Michaela Blott {Michaela Blott Dblpeaxgeah}; Philip Heng Wai Leong {Philip Heng Wai Leong Dblpfexccc}; Magnus Jahre {Magnus Jahre Dblpiixcibi}; Kees A. Vissers {Kees A. Vissers Dblpdbxfdh}
+MTP-Caffe: Memory, Timing, and Power aware tool for mapping CNNs to GPUs | Yu Yang {Yu Yang Dblpbgxefafyca}; Syed M. A. H. Jafri {Syed M. A. H. Jafri Dblpefxiaac}; Ahmed Hemani {Ahmed Hemani Dblpecxfbdc}; Dimitrios Stathis {Dimitrios Stathis Dblpbdhxjeai}

@@ -1,0 +1,11 @@
+# PARMA-DITAM 2021 (12th PARMA-DITAM), held with HIPEAC 2021
+# source: https://www.dagstuhl.de/dagpub/978-3-95977-181-8; https://dblp.org/rec/conf/hipeac/BouraouiJC21; https://dblp.org/rec/conf/hipeac/IrvingPBP21; https://dblp.org/rec/conf/hipeac/Magnani0CA21; https://dblp.org/rec/conf/hipeac/FerikoglouMTXS21; https://dblp.org/rec/conf/hipeac/ColonnelliCEPSA21 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Proceedings | 
+@talk Editors of the proceedings | João Bispo {João Bispo Dblpiaxgiac} [editor]; Stefano Cherubin {Stefano Cherubin Dblpbiaxibbj} [editor]; José Flich {José Flich Dblpihxbbfi} [editor]
+@session Papers | 
+Towards Adaptive Multi-Alternative Process Network | Hasna Bouraoui {Hasna Bouraoui Dblpcadxgjed}; Chadlia Jerad {Chadlia Jerad Dblpcexeabc}; Jerónimo Castrillón {Jerónimo Castrillón Dblpaexfdch}
+BifurKTM: Approximately Consistent Distributed Transactional Memory for GPUs | Samuel Irving {Samuel Irving Dblpbeixjjbf}; Lu Peng {Lu Peng Dblpbgxgbjjyb}; Costas Busch {Costas Busch Dblpdixbcgi}; Jih-Kwon Peir {Jih-Kwon Peir Dblpdgxegi}
+The Impact of Precision Tuning on Embedded Systems Performance: A Case Study on Field-Oriented Control | Gabriele Magnani {Gabriele Magnani Dblpcigxhgad}; Daniele Cattaneo {Daniele Cattaneo Dblpbjcxfaacyc}; Michele Chiari {Michele Chiari Dblpbiixfhcf}; Giovanni Agosta {Giovanni Agosta Dblpaxgiovanniagosta}
+Resource Aware GPU Scheduling in Kubernetes Infrastructure | Aggelos Ferikoglou {Aggelos Ferikoglou Dblpcigxgjcf}; Dimosthenis Masouros {Dimosthenis Masouros Dblpcadxfgcf}; Achilleas Tzenetopoulos {Achilleas Tzenetopoulos Dblpchgxgdai}; Sotirios Xydis {Sotirios Xydis Dblpbjxbdch}; Dimitrios Soudris {Dimitrios Soudris Dblpsxdimitriossoudris}
+HPC Application Cloudification: The StreamFlow Toolkit (Invited Paper) | Iacopo Colonnelli {Iacopo Colonnelli Dblpcdhxicih}; Barbara Cantalupo {Barbara Cantalupo Dblpifxeiai}; Roberto Esposito {Roberto Esposito Dblpfaxgaaf}; Matteo Pennisi {Matteo Pennisi Dblpciexajid}; Concetto Spampinato {Concetto Spampinato Dblpdcxffed}; Marco Aldinucci {Marco Aldinucci Dblphfxfcej}

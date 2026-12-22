@@ -1,0 +1,17 @@
+# One row per edition of PARMA-DITAM (PARMA). Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2010	1	arcs	February 22-25, 2010	Hannover, Germany	https://dblp.org/db/conf/arcs/arcs2010w.html
+2	2011	2	arcs	February 22-25, 2011	Como, Italy	http://www.vde-verlag.de/buecher/563333/arcs-2011.html
+3	2012	3	arcs	February 28 - March 2, 2012	Munich, Germany	https://dblp.org/db/conf/arcs/arcs2012w.html
+4	2014	5	hipeac	January 20, 2014	Vienna, Austria	https://doi.org/10.1145/2556863
+5	2015	6	hipeac	January 21, 2015	Amsterdam, The Netherlands	https://doi.org/10.1145/2701310
+6	2016	7	hipeac	January 18, 2016	Prague, Czech Republic	https://doi.org/10.1145/2872421
+7	2017	8	hipeac	January 25, 2017	Stockholm, Sweden	https://doi.org/10.1145/3029580
+8	2018	9	hipeac	January 23, 2018	Manchester, UK	https://doi.org/10.1145/3183767
+9	2020	11	hipeac	January 2020	Bologna, Italy	https://doi.org/10.1145/3381427
+10	2021	12	hipeac	January 19, 2021	online (Budapest, Hungary)	https://www.dagstuhl.de/dagpub/978-3-95977-181-8
+11	2022	13	hipeac	June 22, 2022	Budapest, Hungary	https://www.dagstuhl.de/dagpub/978-3-95977-231-0
+12	2023	14	hipeac	January 17, 2023	Toulouse, France	https://www.dagstuhl.de/dagpub/978-3-95977-269-3
+13	2024	15	hipeac	January 18, 2024	Munich, Germany	https://www.dagstuhl.de/dagpub/978-3-95977-307-2
+14	2025	16	hipeac	January 22, 2025	Barcelona, Spain	https://www.dagstuhl.de/dagpub/978-3-95977-363-8
+15	2026	17	hipeac	January 27, 2026	Krakow, Poland	https://www.dagstuhl.de/dagpub/978-3-95977-416-1

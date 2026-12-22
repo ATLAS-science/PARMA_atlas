@@ -1,0 +1,141 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,session,Papers,,,,parma2010.txt
+1,2010,paper,Improved Programming of GPU Architectures through Automated Data Allocation and Loop Restructuring,Andrea Di Biagio; Giovanni Agosta,Papers,,parma2010.txt
+1,2010,paper,Extending a Light-weight Runtime System by Dynamic Instrumentation for Performance Evaluation,Mario Kicherer; Fabian Nowak; Rainer Buchty; Wolfgang Karl,Papers,,parma2010.txt
+1,2010,paper,Parallelism and Retargetability in the ILDJIT Dynamic Compiler,Michele Tartara; Simone Campanoni; Giovanni Agosta; Stefano Crespi Reghizzi,Papers,,parma2010.txt
+1,2010,paper,CPM: A Cross-Layer Framework to Efficiently Support Distributed Resources Management,Patrick Bellasi; Stefano Bosisio; Matteo Carnevali; William Fornaciari; David Siorpaes,Papers,,parma2010.txt
+1,2010,paper,An Efficient Run-Time Management Methodology for Stereo Matching Application,Giovanni Mariani; Chantal Ykman-Couvreur; Ke Zhang; Lu Zhang; Gauthier Lafruit,Papers,,parma2010.txt
+1,2010,paper,Dynamic Frequency Scaling for MPSoCs based on Chaotic Workload Analysis,Nikolaos Zompakis; Vasileios Tsoutsouras; Alexandros Bartzas; Dimitrios Soudris; Georgios P. Pavlos,Papers,,parma2010.txt
+1,2010,paper,Modeling Separate Memory Spaces in Native Co-simulation with SystemC for Design Space Exploration,Hector Posadas; Eugenio Villar,Papers,,parma2010.txt
+1,2010,paper,Fast Design Space Exploration Environment Applied on NoC's for 3D-Stacked MPSoC's,Alienor Richard; Dragomir Milojevic; Frédéric Robert; Alexandros Bartzas; Antonis Papanikolaou; Kostas Siozios; Dimitrios Soudris,Papers,,parma2010.txt
+1,2010,paper,Multicube Explorer: An Open Source Framework for Design Space Exploration of Chip Multi-Processors,Vittorio Zaccaria; Gianluca Palermo; Fabrizio Castro; Cristina Silvano; Giovanni Mariani,Papers,,parma2010.txt
+2,2011,session,Papers,,,,parma2011.txt
+2,2011,paper,Quick_Hotspot: A Software Supported Methodology for Supporting Run-Time Thermal Analysis at MPSoC Designs,Kostas Siozios; Dimitrios Rodopoulos; Dimitrios Soudris,Papers,,parma2011.txt
+2,2011,paper,Dynamic estimation of thermal status information in embedded MPSoC architectures,Simone Corbetta; William Fornaciari,Papers,,parma2011.txt
+2,2011,paper,Runtime Tuning of Dynamic Memory Management For Mitigating Footprint-Fragmentation Variations,Sotirios Xydis; Ioannis S. Stamelakos; Alexandros Bartzas; Dimitrios Soudris,Papers,,parma2011.txt
+2,2011,paper,Virtualization for Morphable Multi-Cores,Panayiotis Petrides; Frederico Pratas; Leonel Sousa; Pedro Trancoso,Papers,,parma2011.txt
+2,2011,paper,Synchronous Reactive Fine Grain Tasks Management for Homogeneous Many-Core Architectures,Maroun Ojail; Raphaël David; Karim Ben Chehida; Yves Lhuillier; Luca Benini,Papers,,parma2011.txt
+2,2011,paper,Run-Time Scheduling with the C2muTC/SL Parallelizing Compiler,Dimitris Saougkos; George Manis,Papers,,parma2011.txt
+2,2011,paper,Techniques and Visualization Approaches for Analyzing Local and Global Pareto Optimal Sets in Multi-Objective Design Space Exploration,Toktam Taghavi; Andy D. Pimentel,Papers,,parma2011.txt
+2,2011,paper,Multi-threading support for system-level performance simulation of multi-core architectures,Jukka Saastamoinen; Subayal Khan; Kari Tiensyrjä; Tapio Taipale,Papers,,parma2011.txt
+2,2011,paper,Customizing a VLIW Chip Multiprocessor for Motion Estimation Algorithms,Vassilios A. Chouliaras; George Lentaris; Dionisios I. Reisis; David Stevens,Papers,,parma2011.txt
+3,2012,session,Papers,,,,parma2012.txt
+3,2012,paper,Efficient Memory Allocations on a Many-Core Accelerator,Ioannis Koutras; Alexandros Bartzas; Dimitrios Soudris,Papers,,parma2012.txt
+3,2012,paper,Improving Cache Locality for Ray Casting with CUDA,Yuki Sugimoto; Fumihiko Ino; Kenichi Hagihara,Papers,,parma2012.txt
+3,2012,paper,Run-Time Dynamic Data Type Transformations,Lazaros Papadopoulos; Alexandros Bartzas; Dimitrios Soudris,Papers,,parma2012.txt
+3,2012,paper,Evaluating Run-time Resource Management Policies for Multi-core Embedded Platforms with the EMME Evaluation Framework,Giovanni Mariani; Gianluca Palermo; Vittorio Zaccaria; Cristina Silvano,Papers,,parma2012.txt
+3,2012,paper,Processor Coupling Architecture for Aggressive Voltage Scaling on Multicores,Koji Kugata; Shinpei Soda; Yohei Nakata; Shunsuke Okumura; Shintaro Izumi; Masahiko Yoshimoto; Hiroshi Kawaguchi,Papers,,parma2012.txt
+3,2012,paper,Exploiting Bit-level Parallelism in GPGPUs: a Case Study on KeeLoq Exhaustive Search Attacks,Giovanni Agosta; Alessandro Barenghi; Gerardo Pelosi,Papers,,parma2012.txt
+3,2012,paper,Fast Scenario-Based Design Space Exploration using Feature Selection,Peter van Stralen; Andy D. Pimentel,Papers,,parma2012.txt
+3,2012,paper,Sub-word Handling in Data-parallel Mapping,Georgia Psychou; Robert Fasthuber; Jos Hulzink; Jos Huisken; Francky Catthoor,Papers,,parma2012.txt
+3,2012,paper,Concurrent Phase Classification for Accelerating MPSoC Simulation,Melhem Tawk; Khaled Z. Ibrahim; Smaïl Niar,Papers,,parma2012.txt
+4,2014,session,Proceedings,,,,parma2014.txt
+4,2014,talk,Editors of the proceedings,Cristina Silvano (editor); João M. P. Cardoso (editor); Michael Hübner (editor),Proceedings,,parma2014.txt
+4,2014,session,Papers,,,,parma2014.txt
+4,2014,paper,An Interactive Tool based on Polly for Detection and Parallelization of Loops,Diana Göhringer; Jan Tepelmann,Papers,,parma2014.txt
+4,2014,paper,On Expressing Strategies for Directive-Driven Multicore Programing Models,Ricardo Nobre; Pedro Pinto; Tiago Carvalho; João M. P. Cardoso; Pedro C. Diniz,Papers,,parma2014.txt
+4,2014,paper,Effective Platform-Level Exploration for Heterogeneous Multicores Exploiting Simulation-Induced Slacks,Efstathios Sotiriou-Xanthopoulos; Sotirios Xydis; Kostas Siozios; George Economakos; Dimitrios Soudris,Papers,,parma2014.txt
+4,2014,paper,A cycle-accurate synthesizable MIPS simulator in Simulink,Thomas Sideropoulos; Nikos P. Pitsianis,Papers,,parma2014.txt
+4,2014,paper,Extending a Run-time Resource Management framework to support OpenCL and Heterogeneous Systems,Giuseppe Massari; Chiara Caffarri; Patrick Bellasi; William Fornaciari,Papers,,parma2014.txt
+4,2014,paper,Exploiting Performance Counters for Energy Efficient Co-Scheduling of Mixed Workloads on Multi-Core Platforms,Simone Libutti; Giuseppe Massari; Patrick Bellasi; William Fornaciari,Papers,,parma2014.txt
+4,2014,paper,Fine-Grained Link Locking Within Power and Latency Transaction Level Modelling in Wormhole Switching Non-Preemptive Networks On Chip,James Harbin; Leandro Soares Indrusiak,Papers,,parma2014.txt
+5,2015,session,Proceedings,,,,parma2015.txt
+5,2015,talk,Editors of the proceedings,Giovanni Agosta (editor); Cristina Silvano (editor); João M. P. Cardoso (editor); Michael Hübner (editor),Proceedings,,parma2015.txt
+5,2015,session,Papers,,,,parma2015.txt
+5,2015,paper,Fast&Furious: A Tool for Detecting Covert Racing,Alberto Ros; Stefanos Kaxiras,Papers,,parma2015.txt
+5,2015,paper,Intelligent Vehicle Perception: Toward the Integration on Embedded Many-core,Tiana A. Rakotovao; Diego Puschini; Julien Mottin; Lukas Rummelhard; Amaury Nègre; Christian Laugier,Papers,,parma2015.txt
+5,2015,paper,Sequential and Parallel Code Sections are Different: they may require different Processors,Surya Narayanan; André Seznec,Papers,,parma2015.txt
+5,2015,paper,Adaptive Energy Minimization of OpenMP Parallel Applications on Many-Core Systems,Rishad A. Shafik; Anup Das; Sheng Yang; Geoff V. Merrett; Bashir M. Al-Hashimi,Papers,,parma2015.txt
+5,2015,paper,Scalable and Dynamic Global Power Management for Multicore Chips,Mwaffaq Otoom; Pedro Trancoso; Hisham M. Almasaeid; Mohammad A. Alzubaidi,Papers,,parma2015.txt
+5,2015,paper,Auto-Tuning OmpSs-OpenCL Kernels Across GPU Machines,Vinoth Krishnan Elangovan; Rosa M. Badia; Eduard Ayguadé,Papers,,parma2015.txt
+6,2016,session,Proceedings,,,,parma2016.txt
+6,2016,talk,Editors of the proceedings,Cristina Silvano (editor); João M. P. Cardoso (editor); Giovanni Agosta (editor); Michael Hübner (editor),Proceedings,,parma2016.txt
+6,2016,session,Papers,,,,parma2016.txt
+6,2016,paper,Stack size estimation on machine-independent intermediate code for OpenCL kernels,Stefano Cherubin; Michele Scandale; Giovanni Agosta,Papers,,parma2016.txt
+6,2016,paper,Predictive modeling methodology for compiler phase-ordering,Amir Hossein Ashouri; Andrea Bignoli; Gianluca Palermo; Cristina Silvano,Papers,,parma2016.txt
+6,2016,paper,Flexible resource allocation and management for application graphs on ReNÉ MPSoC,Kavitha T. Madhu; Anuj Rao; Saptarsi Das; Madhava Krishna C.; S. K. Nandy; Ranjani Narayan,Papers,,parma2016.txt
+6,2016,paper,Low communication overhead dynamic mapping of multiple HEVC video stream decoding on NoCs,Hashan Roshantha Mendis; Leandro Soares Indrusiak,Papers,,parma2016.txt
+6,2016,paper,Deploying and monitoring hadoop MapReduce analytics on single-chip cloud computer,Andreas-Lazaros Georgiadis; Sotirios Xydis; Dimitrios Soudris,Papers,,parma2016.txt
+6,2016,paper,Runtime resource management for embedded and HPC systems,William Fornaciari; Gianmario Pozzi; Federico Reghenzani; Andrea Marchese; Mauro Belluschi,Papers,,parma2016.txt
+7,2017,session,Papers,,,,parma2017.txt
+7,2017,paper,Dataflow Acceleration of scikit-learn Gaussian Process Regression,Michail Doukas; Sotirios Xydis; Dimitrios Soudris,Papers,,parma2017.txt
+7,2017,paper,VectorPU: A Generic and Efficient Data-container and Component Model for Transparent Data Transfer on GPU-based Heterogeneous Systems,Lu Li; Christoph W. Kessler,Papers,,parma2017.txt
+7,2017,paper,Using PEGs for Automatic Extraction of Memory Access Descriptions to Support Data-Parallel Pattern Recognition,María H. Auras-Rodríguez; Anthony Zimmermann; Gerd Ascheid; Rainer Leupers,Papers,,parma2017.txt
+7,2017,paper,On Boosting Energy-Efficiency of Heterogeneous Embedded Systems via Game Theory,David Pereira; Aleksandar Ilic; Leonel Sousa,Papers,,parma2017.txt
+7,2017,paper,Scaling Binarized Neural Networks on Reconfigurable Logic,Nicholas J. Fraser; Yaman Umuroglu; Giulio Gambardella; Michaela Blott; Philip Heng Wai Leong; Magnus Jahre; Kees A. Vissers,Papers,,parma2017.txt
+7,2017,paper,"MTP-Caffe: Memory, Timing, and Power aware tool for mapping CNNs to GPUs",Yu Yang; Syed M. A. H. Jafri; Ahmed Hemani; Dimitrios Stathis,Papers,,parma2017.txt
+8,2018,session,Papers,,,,parma2018.txt
+8,2018,paper,HyperLoom: A Platform for Defining and Executing Scientific Pipelines in Distributed Environments,Vojtech Cima; Stanislav Böhm; Jan Martinovic; Jiri Dvorský; Katerina Janurová; Tom Vander Aa; Thomas J. Ashby; Vladimir I. Chupakhin,Papers,,parma2018.txt
+8,2018,paper,Managing Heterogeneous Resources in HPC Systems,Giovanni Agosta; William Fornaciari; Giuseppe Massari; Anna Pupykina; Federico Reghenzani; Michele Zanella,Papers,,parma2018.txt
+8,2018,paper,AutoPar-Clava: An Automatic Parallelization source-to-source tool for C code applications,Hamid Arabnejad; João Bispo; Jorge G. Barbosa; João M. P. Cardoso,Papers,,parma2018.txt
+8,2018,paper,Implicit Data-Parallelism in Kahn Process Networks: Bridging the MacQueen Gap,Robert Khasanov; Andrés Goens; Jerónimo Castrillón,Papers,,parma2018.txt
+8,2018,paper,Aspect-Driven Mixed-Precision Tuning Targeting GPUs,Ricardo Nobre; Luís Reis; João Bispo; Tiago Carvalho; João M. P. Cardoso; Stefano Cherubin; Giovanni Agosta,Papers,,parma2018.txt
+8,2018,paper,Impact of Vectorization Over 16-bit Data-Types on GPUs,Luís Reis; Ricardo Nobre; João M. P. Cardoso,Papers,,parma2018.txt
+8,2018,paper,Enabling Run-Time Managed Distributed Mobile Computing,Michele Zanella; Giuseppe Massari; William Fornaciari,Papers,,parma2018.txt
+8,2018,paper,Automatic OpenCL Code Generation from LLVM-IR using Polyhedral Optimization,Lester Kalms; Tim Hebbeler; Diana Göhringer,Papers,,parma2018.txt
+8,2018,paper,Embedded Runtime for Reconfigurable Dataflow Graphs on Manycore Architectures,Hugo Miomandre; Julien Hascoët; Karol Desnos; Kevin J. M. Martin; Benoît Dupont de Dinechin; Jean-François Nezan,Papers,,parma2018.txt
+8,2018,paper,Reducing Code Size in Scheduling Synchronous Dataflow Graphs on Multicore Systems,Mingze Ma; Rizos Sakellariou,Papers,,parma2018.txt
+8,2018,paper,Criticality-driven Design Space Exploration for Mixed-Criticality Heterogeneous Parallel Embedded Systems,Vittoriano Muttillo; Giacomo Valente; Luigi Pomante,Papers,,parma2018.txt
+9,2020,session,Papers,,,,parma2020.txt
+9,2020,paper,Sparse Matrix-Dense Matrix Multiplication on Heterogeneous CPU+FPGA Embedded System,Mohammad Hosseinabady; José L. Núñez-Yáñez,Papers,,parma2020.txt
+9,2020,paper,Run-Time Power Modelling in Embedded GPUs with Dynamic Voltage and Frequency Scaling,José L. Núñez-Yáñez; Kris Nikov; Kerstin Eder; Mohammad Hosseinabady,Papers,,parma2020.txt
+9,2020,paper,Fault-Tolerant Online Scheduling Algorithms for CubeSats,Petr Dobiás; Emmanuel Casseau; Oliver Sinnen,Papers,,parma2020.txt
+9,2020,paper,An OpenMP Parallel Genetic Algorithm for Design Space Exploration of Heterogeneous Multi-processor Embedded Systems,Vittoriano Muttillo; Paolo Giammatteo; Giuseppe Fiorilli; Luigi Pomante,Papers,,parma2020.txt
+9,2020,paper,Automated Precision Tuning in Activity Classification Systems: A Case Study,Nicola Fossati; Daniele Cattaneo; Michele Chiari; Stefano Cherubin; Giovanni Agosta,Papers,,parma2020.txt
+10,2021,session,Proceedings,,,,parma2021.txt
+10,2021,talk,Editors of the proceedings,João Bispo (editor); Stefano Cherubin (editor); José Flich (editor),Proceedings,,parma2021.txt
+10,2021,session,Papers,,,,parma2021.txt
+10,2021,paper,Towards Adaptive Multi-Alternative Process Network,Hasna Bouraoui; Chadlia Jerad; Jerónimo Castrillón,Papers,,parma2021.txt
+10,2021,paper,BifurKTM: Approximately Consistent Distributed Transactional Memory for GPUs,Samuel Irving; Lu Peng; Costas Busch; Jih-Kwon Peir,Papers,,parma2021.txt
+10,2021,paper,The Impact of Precision Tuning on Embedded Systems Performance: A Case Study on Field-Oriented Control,Gabriele Magnani; Daniele Cattaneo; Michele Chiari; Giovanni Agosta,Papers,,parma2021.txt
+10,2021,paper,Resource Aware GPU Scheduling in Kubernetes Infrastructure,Aggelos Ferikoglou; Dimosthenis Masouros; Achilleas Tzenetopoulos; Sotirios Xydis; Dimitrios Soudris,Papers,,parma2021.txt
+10,2021,paper,HPC Application Cloudification: The StreamFlow Toolkit (Invited Paper),Iacopo Colonnelli; Barbara Cantalupo; Roberto Esposito; Matteo Pennisi; Concetto Spampinato; Marco Aldinucci,Papers,,parma2021.txt
+11,2022,session,Proceedings,,,,parma2022.txt
+11,2022,talk,Editors of the proceedings,Francesca Palumbo (editor); João Bispo (editor); Stefano Cherubin (editor),Proceedings,,parma2022.txt
+11,2022,session,Papers,,,,parma2022.txt
+11,2022,paper,SO(DA)2: End-to-end Generation of Specialized Reconfigurable Architectures (Invited Talk),Antonino Tumeo; Nicolas Bohm Agostini; Serena Curzel; Ankur Limaye; Cheng Tan; Vinay Amatya; Marco Minutoli; Vito Giovanni Castellana; Ang Li; Joseph B. Manzano,Papers,,parma2022.txt
+11,2022,paper,Just-In-Time Composition of Reconfigurable Overlays (Invited Talk),Rafael Zamacola; Andrés Otero; Alfonso Rodríguez; Eduardo de la Torre,Papers,,parma2022.txt
+11,2022,paper,COLA-Gen: Active Learning Techniques for Automatic Code Generation of Benchmarks,Maksim Berezov; Corinne Ancourt; Justyna Zawalska; Maryna Savchenko,Papers,,parma2022.txt
+11,2022,paper,Energy-Aware HEVC Software Decoding On Mobile Heterogeneous Multi-Cores Architectures,Mohammed Bey Ahmed Khernache; Jalil Boukhobza; Yahia Benmoussa; Daniel Ménard,Papers,,parma2022.txt
+11,2022,paper,Precision Tuning in Parallel Applications,Gabriele Magnani; Lev Denisov; Daniele Cattaneo; Giovanni Agosta,Papers,,parma2022.txt
+11,2022,paper,Multithread Accelerators on FPGAs: A Dataflow-Based Approach,Francesco Ratto; Stefano Esposito; Carlo Sau; Luigi Raffo; Francesca Palumbo,Papers,,parma2022.txt
+11,2022,paper,Efficient Memory Management for Modelica Simulations,Michele Scuttari; Nicola Camillucci; Daniele Cattaneo; Federico Terraneo; Giovanni Agosta,Papers,,parma2022.txt
+12,2023,session,Proceedings,,,,parma2023.txt
+12,2023,talk,Editors of the proceedings,João Bispo (editor); Henri-Pierre Charles (editor); Stefano Cherubin (editor); Giuseppe Massari (editor),Proceedings,,parma2023.txt
+12,2023,session,Papers,,,,parma2023.txt
+12,2023,paper,ByteNite: A New Business Model for Grid Computing (Invited Paper),Fabio Caironi; Niccolò Andrea Castelli,Papers,,parma2023.txt
+12,2023,paper,Challenges and Opportunities in C/C++ Source-To-Source Compilation (Invited Paper),João Bispo; Nuno Paulino; Luís Miguel Sousa,Papers,,parma2023.txt
+12,2023,paper,RUST-Encoded Stream Ciphers on a RISC-V Parallel Ultra-Low-Power Processor (Invited Paper),Francesco Barchi; Giacomo Pasini; Emanuele Parisi; Giuseppe Tagliavini; Andrea Bartolini; Andrea Acquaviva,Papers,,parma2023.txt
+12,2023,paper,An Evaluation of the State-Of-The-Art Software and Hardware Implementations of BIKE,Andrea Galimberti; Gabriele Montanaro; William Fornaciari; Davide Zoni,Papers,,parma2023.txt
+12,2023,paper,MonTM: Monitoring-Based Thermal Management for Mixed-Criticality Systems,Marcel Mettler; Martin Rapp; Heba Khdr; Daniel Mueller-Gritschneder; Jörg Henkel; Ulf Schlichtmann,Papers,,parma2023.txt
+12,2023,paper,Dynamic Power Consumption of the Full Posit Processing Unit: Analysis and Experiments,Michele Piccoli; Davide Zoni; William Fornaciari; Giuseppe Massari; Marco Cococcioni; Federico Rossi; Sergio Saponara; Emanuele Ruffaldi,Papers,,parma2023.txt
+12,2023,paper,Adjacent LSTM-Based Page Scheduling for Hybrid DRAM/NVM Memory Systems,Manolis Katsaragakis; Konstantinos Stavrakakis; Dimosthenis Masouros; Lazaros Papadopoulos; Dimitrios Soudris,Papers,,parma2023.txt
+13,2024,session,Proceedings,,,,parma2024.txt
+13,2024,talk,Editors of the proceedings,João Bispo (editor); Sotirios Xydis (editor); Serena Curzel (editor); Luís Miguel Sousa (editor),Proceedings,,parma2024.txt
+13,2024,session,Papers,,,,parma2024.txt
+13,2024,paper,High-Level Synthesis Developments in the Context of European Space Technology Research (Invited Talk),Fabrizio Ferrandi; Michele Fiorito; Claudio Barone; Giovanni Gozzi; Serena Curzel,Papers,,parma2024.txt
+13,2024,paper,Accelerator-Driven Data Arrangement to Minimize Transformers Run-Time on Multi-Core Architectures,Alireza Amirshahi; Giovanni Ansaloni; David Atienza,Papers,,parma2024.txt
+13,2024,paper,"Zero-Copy, Minimal-Blackout Virtual Machine Migrations Using Disaggregated Shared Memory",Andreas Grapentin; Felix Eberhardt; Tobias Zagorni; Andreas Polze; Michele Gazzetti; Christian Pinto,Papers,,parma2024.txt
+13,2024,paper,Precision Tuning the Rust Memory-Safe Programming Language,Gabriele Magnani; Lev Denisov; Daniele Cattaneo; Giovanni Agosta; Stefano Cherubin,Papers,,parma2024.txt
+13,2024,paper,Embedded Multi-Core Code Generation with Cross-Layer Parallelization,Oliver Oey; Michael Hübner; Timo Stripf; Jürgen Becker,Papers,,parma2024.txt
+13,2024,paper,Accelerating Large-Scale Graph Processing with FPGAs: Lesson Learned and Future Directions,Marco Procaccini; Amin Sahebi; Marco Barbone; Wayne Luk; Georgi Gaydadjiev; Roberto Giorgi,Papers,,parma2024.txt
+14,2025,session,Proceedings,,,,parma2025.txt
+14,2025,talk,Editors of the proceedings,Daniele Cattaneo (editor); Maria Fazio (editor); Leonidas Kosmidis (editor); Gabriele Morabito (editor),Proceedings,,parma2025.txt
+14,2025,session,Papers,,,,parma2025.txt
+14,2025,paper,Analysis of GPU Memory Allocation Characteristics,Marcos Rodriguez; Irune Yarza; Leonidas Kosmidis; Alejandro J. Calderón,Papers,,parma2025.txt
+14,2025,paper,Custom Floating-Point Computations for the Optimization of ODE Solvers on FPGA,Serena Curzel; Marco Gribaudo,Papers,,parma2025.txt
+14,2025,paper,System-Level Timing Performance Estimation Based on a Unifying HW/SW Performance Metric,Vittoriano Muttillo; Vincenzo Stoico; Giacomo Valente; Marco Santic; Luigi Pomante; Daniele Frigioni,Papers,,parma2025.txt
+14,2025,paper,Towards Studying the Effect of Compiler Optimizations and Software Randomization on GPU Reliability,Pau López Castillón; Xavier Caricchio Hernández; Leonidas Kosmidis,Papers,,parma2025.txt
+14,2025,paper,Evaluation of the Parallel Features of Rust for Space Systems,Alberto Perugini; Leonidas Kosmidis,Papers,,parma2025.txt
+14,2025,paper,HiPART: High-Performance Technology for Advanced Real-Time Systems,Sara Royuela; Adrian Munera; Chenle Yu; Josep Pinot,Papers,,parma2025.txt
+15,2026,session,Proceedings,,,,parma2026.txt
+15,2026,talk,Editors of the proceedings,Davide Baroffio (editor); Paola Busia (editor); Lev Denisov (editor); Nitin Shukla (editor),Proceedings,,parma2026.txt
+15,2026,session,Papers,,,,parma2026.txt
+15,2026,paper,"Distributed Task Execution: Opportunities, Challenges and Lessons Learnt from OmpSs-2@Cluster (Invited Talk)",Paul M. Carpenter; Omar Shaaban; Juliette Fournis d'Albiat; Isabel Piedrahita,Papers,,parma2026.txt
+15,2026,paper,SLURM-Managed HyperParameter Optimization,Anusha Chattopadhyay; Hendrik Borras; Bernhard Klein; Holger Fröning,Papers,,parma2026.txt
+15,2026,paper,High Performance Visualization with VisIVO Across Cloud and HPC,Umer Arshad; Eva Sciacca; Nicola Tuccari; Fabio Pitari; Giuseppa Muscianisi,Papers,,parma2026.txt
+15,2026,paper,Inter-Procedural Strength Reduction for Embedded Systems,Giovanni Agosta,Papers,,parma2026.txt
+15,2026,paper,LAMINA: An MLIR-Based Translation Library for Heterogeneous Quantum-Classical Compilation,Marco De Pascale; Mario Hernández Vera; Jorge Echavarria; Muhammad Nufail Farooqi; Martin Schulz; Laura Brandon Schulz,Papers,,parma2026.txt
+15,2026,paper,Accelerating GPGPU Simulation by Strategically Parallelizing the Compute Bottleneck,Jakob Sachs; Tim Lühnen; Sohan Lal,Papers,,parma2026.txt
+15,2026,paper,Linking High-Level Synthesis with FPGA Runtime Orchestration,Despoina Tomkou; Aggelos Ferikoglou; Dimosthenis Masouros; Sotirios Xydis; Dimitrios Soudris,Papers,,parma2026.txt
+15,2026,paper,Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs,Dionysios Kefallinos; Georgios Alexandris; Alexis Maras; Panagiotis Chaidos; Manil Dev Gomony; Henk Corporaal; Dimitrios Soudris; Sotirios Xydis,Papers,,parma2026.txt
